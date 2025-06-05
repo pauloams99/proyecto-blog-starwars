@@ -1,6 +1,6 @@
-let pronoun = ['the', 'our', 'They', 'That'];
-let adj = ['great', 'big', 'happy', 'nice'];
-let noun = ['jogger', 'racoon', 'tiger', 'cat'];
+let pronoun = ['the', 'our'];
+let adj = ['great', 'big'];
+let noun = ['jogger', 'racoon'];
 
 
 for (let a = 0; a < pronoun.length; a++) {
